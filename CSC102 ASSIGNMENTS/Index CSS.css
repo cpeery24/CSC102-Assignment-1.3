@@ -1,0 +1,53 @@
+/* 
+declaration block::after
+selector{
+    property: value;
+    property2: value;
+ }
+ */
+
+ body{
+    background-image: linear-gradient(#d45c5c, rgb(87,69,69));
+    color: ghostwhite;
+}
+/* body section modifies background and text color, I chose a linear gradient backgroung and modified the colors.*/
+
+ nav{
+    height: 600px;
+    width: 200px;
+    float: left;
+    padding: 5px;
+    line-height: 30px;
+ }
+
+ footer{
+    text-align: center;
+    margin-right: 200px;
+ }
+ /*I do not currently have a footer, this is a placeholder.*/
+
+#KirbMeme{
+    margin-right: 200px;
+    width: 400px;
+ }
+ /*I wanted different effects for each image, KirbMeme properties are only for the home page image. I chose to follow the exact directions for this one. */
+
+#UAT{
+    display: block;
+    margin-right: auto;
+    margin-left: auto;
+}
+/*I REALLY wanted my UAT image centered, so I googled how to do so with block. Margin left and right set as auto center the UAT image. The margins were not working without
+ first setting the display property for the UAT image to block.*/
+
+h1{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+ }
+ /*I changed the alighnment and font of my h1 title.*/
+
+  h2{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+ }
+ /*I also included an h2 subtitle indicating my major so I wanted to match the alignment and font style of this to the h1 title.*/
